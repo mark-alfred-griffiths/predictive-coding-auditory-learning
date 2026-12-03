@@ -5,3 +5,6 @@ jaxlib==0.9.0.1
 numpy==2.3.5
 matplotlib==3.10.8
 pytest==9.0.2
+
+# Pandas version used in the December 2026 expanded experiment.
+pandas==3.1.2

@@ -27,6 +27,21 @@ Two small examples export inspectable CSV and JSON and one plot without external
 
 This repository curates the original predictive-coding computational investigation and numerical validation carried out by Mark A. Griffiths. It retains the tested underlying model code unchanged and adds separately testable example entry points and documentation. Prior independent predictive-coding work was undertaken with guidance from Professors Christopher Buckley and Karl Friston; the UBEL doctoral proposal concerns proposed work with Professor Peter Howell. See [provenance](docs/provenance.md), the [MIT License](LICENSE), and the [attribution/licensing review](docs/attribution_and_licensing.md). The owner has confirmed independent development outside paid appointments and commissioned work; the curated code carries his selected MIT License. This owner statement does not replace a review of third-party fragments or the final Git history. **Release status:** This curated repository is public; the original `ubel-jpc` source repository remains private. The linked release-review notes document the scope and limits of checks performed before publication.
 
+## Prerequisites
+
+- Python 3.13 (recommended validated environment)
+- Conda and pip
+- JAX and JAXlib — predictive-coding inference and learning
+- NumPy — numerical computation
+- pandas — analysis and aggregation of experimental results
+- Matplotlib — scientific visualisation
+- pytest — numerical validation and regression testing
+- Git — version control
+
+Python dependencies are declared in `pyproject.toml`, with tested versions recorded in `constraints-cpu.txt`.
+
+The sensory-uncertainty and expanded acoustic-observation experiments use NumPy, pandas and Matplotlib and can run entirely on the CPU. No dedicated GPU is required.
+
 ## Install and run (CPU — PyCharm compatible)
 
 Use **Python 3.13** to reproduce the environment tested for this curated version. From the repository root:
