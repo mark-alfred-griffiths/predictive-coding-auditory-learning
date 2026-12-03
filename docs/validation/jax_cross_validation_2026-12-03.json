@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "conditions": 20832,
+  "atol": 1e-12,
+  "rtol": 1e-10,
+  "fields": {
+    "m": {
+      "max_abs_error": 0.0,
+      "failures": 0
+    },
+    "z_pre": {
+      "max_abs_error": 1.1102230246251565e-16,
+      "failures": 0
+    },
+    "p_pre": {
+      "max_abs_error": 1.1102230246251565e-16,
+      "failures": 0
+    },
+    "z_post": {
+      "max_abs_error": 2.220446049250313e-16,
+      "failures": 0
+    },
+    "delta_w": {
+      "max_abs_error": 1.3530843112619095e-16,
+      "failures": 0
+    },
+    "delta_b": {
+      "max_abs_error": 1.3877787807814457e-17,
+      "failures": 0
+    },
+    "residual": {
+      "max_abs_error": 1.3322676295501878e-15,
+      "failures": 0
+    },
+    "energy_before": {
+      "max_abs_error": 8.881784197001252e-16,
+      "failures": 0
+    },
+    "energy_after": {
+      "max_abs_error": 1.3322676295501878e-15,
+      "failures": 0
+    },
+    "z_matched": {
+      "max_abs_error": 3.3306690738754696e-16,
+      "failures": 0
+    }
+  },
+  "matched_state_error": 2.220446049250313e-16,
+  "max_energy_increase": 0.0,
+  "pre_feedback_probability_leakage": 0.0,
+  "environment": {
+    "python": "3.13.18",
+    "jax": "0.9.0.1",
+    "jaxlib": "0.9.0.1",
+    "numpy": "2.3.5",
+    "pandas": "3.1.2",
+    "backend": "cpu",
+    "x64": true,
+    "source_git_blob_sha1": {
+      "ubel_jpc.schemas": "0c266d1eef759b85db63a3a3d12830696ce3c45e",
+      "ubel_jpc.models.analytic_gaussian": "cf611e5a7ce4b5215a29c48b0a4b16ebdb179142",
+      "ubel_jpc.models.coupled_pc": "b725535ed7f8337ad487bc8c23b0c3c940dc3781",
+      "ubel_jpc.models.feedback_learning": "cf8d699aa82ebd352cc332afee5de9a5290c7cdf"
+    },
+    "reviewed_git_blob_sha1": {
+      "ubel_jpc.schemas": "0c266d1eef759b85db63a3a3d12830696ce3c45e",
+      "ubel_jpc.models.analytic_gaussian": "cf611e5a7ce4b5215a29c48b0a4b16ebdb179142",
+      "ubel_jpc.models.coupled_pc": "b725535ed7f8337ad487bc8c23b0c3c940dc3781",
+      "ubel_jpc.models.feedback_learning": "cf8d699aa82ebd352cc332afee5de9a5290c7cdf"
+    },
+    "matches_reviewed_source": true
+  },
+  "scope": "Actual imported scalar JAX functions vs saved independent NumPy grid; energy and matched state references computed from CSV/equations. No JPC adapter or human data."
+}
