@@ -5,5 +5,5 @@ type: software
 authors:
   - family-names: Griffiths
     given-names: Mark A.
-version: 0.1.0
+version: 0.2.0
 abstract: "Curated synthetic Gaussian predictive-coding inference, feedback-dependent auditory learning, and matched-accumulator limitations."

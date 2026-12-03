@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "jax_cross_validation_performed": true,
+  "conditions": 624960,
+  "readout_configurations": 30,
+  "weights": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "biases": [
+    -2.0,
+    -1.0,
+    0.0,
+    1.0,
+    2.0
+  ],
+  "ratio_floor": 1e-12,
+  "atol": 1e-12,
+  "rtol": 1e-10,
+  "baseline_max_abs_error": 1.2212453270876722e-15,
+  "max_jax_abs_error": 3.552713678800501e-15,
+  "environment": {
+    "python": "3.13.18",
+    "jax": "0.9.0.1",
+    "jaxlib": "0.9.0.1",
+    "numpy": "2.3.5",
+    "pandas": "3.1.2",
+    "backend": "cpu",
+    "x64": true,
+    "source_git_blob_sha1": {
+      "ubel_jpc.schemas": "0c266d1eef759b85db63a3a3d12830696ce3c45e",
+      "ubel_jpc.models.analytic_gaussian": "cf611e5a7ce4b5215a29c48b0a4b16ebdb179142",
+      "ubel_jpc.models.coupled_pc": "b725535ed7f8337ad487bc8c23b0c3c940dc3781",
+      "ubel_jpc.models.feedback_learning": "cf8d699aa82ebd352cc332afee5de9a5290c7cdf"
+    },
+    "reviewed_git_blob_sha1": {
+      "ubel_jpc.schemas": "0c266d1eef759b85db63a3a3d12830696ce3c45e",
+      "ubel_jpc.models.analytic_gaussian": "cf611e5a7ce4b5215a29c48b0a4b16ebdb179142",
+      "ubel_jpc.models.coupled_pc": "b725535ed7f8337ad487bc8c23b0c3c940dc3781",
+      "ubel_jpc.models.feedback_learning": "cf8d699aa82ebd352cc332afee5de9a5290c7cdf"
+    },
+    "matches_reviewed_source": true
+  },
+  "scope": "Exploratory deterministic grid, fixed readout each trial, synthetic; w=0 is a negative control and w=8 a solver stress case. Percent reductions exclude near-zero baseline ranges. No model recovery or participant data."
+}
