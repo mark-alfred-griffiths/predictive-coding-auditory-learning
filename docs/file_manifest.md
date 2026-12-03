@@ -1,5 +1,23 @@
 # File-by-file curated manifest
 
+## December 2026 additions (public curated repository)
+
+| Path | Purpose |
+| --- | --- |
+| `examples/uncertainty_sweep.py`, `examples/data/baseline_224.csv` | 224-row uncertainty sweep and fixed synthetic regression reference |
+| `examples/expanded_sweep.py` | Independent NumPy factorial grid |
+| `examples/validate_expanded_jax.py` | Full original-engine comparison and reviewed source hashes |
+| `examples/readout_robustness.py` | Readout variation, exceptions and solver diagnostics |
+| `examples/sequential_learning_sweep.py` | Paired training histories, common continuation and probes |
+| `examples/analyse_psychometrics.py` | Analytic postprocessing, no retraining |
+| `docs/experiments/` | Design, commands, limits and historical/workstation provenance for the extensions |
+| `docs/validation/` | Selected numerical reports and small synthetic summaries, including December psychometric statistics and seed contrasts |
+| `docs/figures/sequential_learning/`, `docs/figures/psychometric_analysis/`, `docs/figures/readout_robustness/` | Selected workstation-generated figures |
+| `docs/reproduce_extended.md`, `scripts/validate_local.sh` | Standard and opt-in extended reproduction |
+
+These are public synthetic demonstration extensions, not copies of the excluded private recovery/forecasting infrastructure. The original manifest below describes the initial curation; its historical exclusions do not prohibit these newly written examples or selected public reports. Full generated `results/`, private proposals, personal correspondence, and the original private repository remain excluded. Version metadata remains at 0.1.0 until an explicit release decision.
+
+
 ## Unmodified copies from original main (source or regression tests)
 
 | Staged path | Treatment / reason |

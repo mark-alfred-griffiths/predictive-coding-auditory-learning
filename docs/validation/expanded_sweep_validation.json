@@ -1,0 +1,19 @@
+{
+  "conditions": 20832,
+  "pre_analytic_max_abs_error": 2.220446049250313e-16,
+  "matched_accumulator_max_abs_error": 4.440892098500626e-16,
+  "max_positive_energy_increase": 8.881784197001252e-16,
+  "reflection_symmetry_max_abs_error": 2.7755575615628914e-17,
+  "max_L32_gradient_residual": 2.8434714582914467e-09,
+  "baseline_max_abs_errors": {
+    "z_pre": 0.0,
+    "p_pre": 0.0,
+    "z_post": 0.0,
+    "delta_w": 0.0,
+    "delta_b": 0.0,
+    "residual": 0.0
+  },
+  "summary_rows": 5208,
+  "absolute_comparison_tolerance": 1e-12,
+  "scope": "Independent NumPy scalar model; fixed readout w=1,b=0; q is learned prior not true prevalence; no sequential learning or human data."
+}

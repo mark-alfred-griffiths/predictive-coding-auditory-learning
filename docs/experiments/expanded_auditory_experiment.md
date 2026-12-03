@@ -1,5 +1,16 @@
 # Expanded synthetic auditory-learning counterfactual experiment
 
+## Workstation update — 3 December 2026
+
+This example is now integrated in the repository. Use the existing installed `pc-auditory` environment and run **from the repository root**, rather than the original standalone-folder instructions below:
+
+```bash
+python examples/expanded_sweep.py --baseline examples/data/baseline_224.csv --outdir results/expanded_sweep
+```
+
+The workstation reproduced 20,832 cells and 5,208 summary rows, with zero discrepancy in all six baseline fields. The separate JAX cross-validation has now passed (20,832 conditions, max discrepancy 1.33e-15, matching reviewed source hashes). See [expanded validation](../validation/expanded_sweep_validation.json) and [JAX validation](../validation/jax_cross_validation_2026-12-03.json). The original standalone description below records the earlier NumPy-only development stage; its statement that the JAX package had not run is historical, not the current status. Sequential and psychometric extensions are now available. No empirical or recovery claim follows.
+
+
 ## Run
 Python 3 with numpy, pandas and matplotlib. From this folder:
 

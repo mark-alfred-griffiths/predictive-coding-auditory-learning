@@ -1,5 +1,10 @@
 # Training inference histories and later standardised categorisation
 
+## Workstation update — 3 December 2026
+
+The full 24-seed experiment passed against the installed reviewed JAX source (all four blob hashes match). It contains 3,456 histories, 518,400 trial steps and 508,032 probe probabilities, with max JAX–NumPy error 1.42e-14 and zero failures. Matched/frozen controls passed. See [validation](../validation/sequential_learning_2026-12-03.json), [probe summary](../validation/sequential_probe_effects_2026-12-03.csv) and [figures](../figures/sequential_learning/). The historical fixture-based results at the end of this file were subsequently reproduced locally. The saved outputs have also passed [psychometric postprocessing](psychometric_analysis.md), with no retraining required. These are model-dependent synthetic results, not evidence of unique predictive coding or participant effects.
+
+
 ## Question
 Does incomplete inference during training alter later category predictions when all agents receive the same probe inputs and inference budget? Do differences persist after a common continuation of supervised learning? This extends the scalar coupled model and the existing `auditory_learning.py` demonstration; no original model files are changed.
 
