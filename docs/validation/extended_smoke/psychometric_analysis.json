@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "upstream_reviewed_source_validated": true,
+  "seeds": [
+    2027,
+    2028,
+    2029,
+    2030
+  ],
+  "checkpoints": 4032,
+  "probe_predictions": 84672,
+  "paired_contrasts": 896,
+  "checks": {
+    "probe_reconstruction_max_abs_error": 2.220446049250313e-16,
+    "matched_state_metrics_max_abs_error": 6.661338147750939e-16,
+    "frozen_metrics_max_abs_error": 0.0,
+    "initial_metrics_max_abs_error": 0.0,
+    "shared_prior_max_abs_error": 0.0,
+    "matched_probe_max_abs_error": 2.220446049250313e-16,
+    "frozen_probe_max_abs_error": 0.0,
+    "previous_contrast_max_abs_error": 2.9110312044517765e-16
+  },
+  "probe_A": 0.6097554689476768,
+  "probe_C": 0.39024453105232315,
+  "lapse": 0.02,
+  "sign_tolerance": 1e-10,
+  "flat_slope_tolerance": 1e-10,
+  "source_sha256": {
+    "validation.json": "3c5a9131474595769eef8b662af02857106e82de72bad9749b61960197ce9418",
+    "checkpoint_states.csv": "a66d7067d9ffb6d6fa282c28db654ef866b8e1409c3c2be68aa55fea0f4b8597",
+    "probe_predictions.csv.gz": "01715e854bb085cde9b03c58ef019b333f68823dbc9d30e1ff5a19e7b1773eb5",
+    "paired_probe_contrasts.csv": "0be0a247c9870daca4260411fed3ef8d2dd69fc65d940d5694947d2ebf2080c6"
+  },
+  "scope": "Postprocessing saved synthetic outputs; no training or fitting; paired descriptive seed variation, no human inference. Boundary summaries only for pairs with both crossings within probe grid."
+}

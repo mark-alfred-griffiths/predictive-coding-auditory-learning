@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "predictive-coding-auditory-learning"
-version = "0.1.0"
+version = "0.2.0"
 description = "Curated reproducible synthetic demonstrations of predictive coding, truncated inference, and subsequent auditory learning"
 readme = "README.md"
 requires-python = ">=3.11"
