@@ -1,5 +1,10 @@
 # JAX cross-validation and fixed-readout robustness
 
+## Workstation update — 3 December 2026
+
+The initial fixture-based tests described at the end of this file were followed by successful direct local runs on the installed original engine. The 20,832-cell comparison and 624,960-cell robustness grid both passed; max errors 1.33e-15 and 3.55e-15 respectively, with all four reviewed model blob hashes matching. See [JAX validation](../validation/jax_cross_validation_2026-12-03.json), [robustness validation](../validation/readout_robustness_2026-12-03.json), [readout summary](../validation/readout_robustness_readout_summary.csv) and [exceptions](../validation/readout_robustness_L8_exceptions.csv). The historical sandbox limitation does not apply to these later local reports. The original scientific limitations still apply.
+
+
 ## Purpose and scope
 
 This extension cross-validates the independent NumPy expanded sweep against the original scalar JAX engine (`pre_feedback_state`, `learn_from_feedback`, `readout_probability`, `accumulator_equivalent`). It then explores the effect of different starting readout weights and biases. Every condition is a fresh synthetic counterfactual; it is not sequential training, human data, or mechanism recovery. The optional external JPC adapter is not used.

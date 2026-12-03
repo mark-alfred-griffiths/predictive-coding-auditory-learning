@@ -1,5 +1,12 @@
 # Pop!_OS, PyCharm and safe Git synchronisation
 
+## December 2026: extended experiments in PyCharm
+
+Retain the `pc-auditory` interpreter; pandas is now declared and pinned. Reinstall with `python -m pip install -e '.[test]' -c constraints-cpu.txt` only when needed. Set `JAX_PLATFORMS=cpu`, `JAX_ENABLE_X64=1`, `MPLBACKEND=Agg` and the repository root as working directory. The [extended reproduction guide](reproduce_extended.md) lists exact script arguments and dependencies between output directories. The standard validation runner now writes fresh results in `results/validation_runs/`; the optional `--full` or `--extended-smoke` modes add the December pipeline. Existing saved sequential outputs can be postprocessed without retraining using `analyse_psychometrics.py`.
+
+Before switching branches, inspect `git status -sb`, `git branch --show-current` and `git remote -v`; commit or safely preserve local changes. Pull `main` with `--ff-only`, then create a topic branch. Do not assume pushing a differently named branch pushes the checked-out commit. Verify the remote and local commit hashes after pushing. Keep private proposals and raw generated data out of the public repository. The historical setup instructions below remain applicable.
+
+
 This is the intended **regular development workflow**, not only a one-off release test. Keep the private original `ubel-jpc` and the curated repository in **different directories and Git remotes**. Do not copy `.git` from the original project.
 
 ## Clone the public curated GitHub repository
